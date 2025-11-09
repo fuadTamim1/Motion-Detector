@@ -1,0 +1,12 @@
+
+---
+
+## ✅ **requirements.txt**
+
+```txt
+opencv-python
+imutils
+numpy
+smtplib    # part of standard library, not required to install
+email      # part of standard library, not required to install
+winsound   # built in on Windows, not installable
